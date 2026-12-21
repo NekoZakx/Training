@@ -1,0 +1,100 @@
+{
+  "version": 11,
+  "exercises": [
+    {
+      "name": "Échauffement",
+      "duration": 180,
+      "description": "Marche sur place, monte les genoux et effectue des rotations des bras. Garde le dos droit, les épaules détendues et augmente progressivement le rythme.",
+      "image": "echauffement.gif",
+      "icon": "🔥"
+    },
+    {
+      "name": "Squats",
+      "duration": 45,
+      "description": "Descends les hanches vers l'arrière comme pour t'asseoir, puis remonte. Garde le dos droit, les talons au sol et les genoux alignés avec les pieds.",
+      "image": "squat.gif",
+      "icon": "🏋️"
+    },
+    {
+      "name": "Planche",
+      "duration": 30,
+      "description": "Maintiens ton corps droit en appui sur les avant-bras et les orteils. Contracte les abdominaux et les fessiers. Évite de creuser le dos ou de lever les hanches.",
+      "image": "planche.gif",
+      "icon": "🧘"
+    },
+    {
+      "name": "Bicep",
+      "duration": 30,
+      "description": "Plie les coudes pour soulever les poids vers les épaules, puis redescends lentement. Garde les coudes près du corps, le dos droit et évite de te balancer.",
+      "image": "Bicep.gif",
+      "icon": "💪"
+    },
+    {
+      "name": "Tricep",
+      "duration": 30,
+      "description": "Effectue des extensions des avant-bras pour travailler l'arrière des bras. Garde les coudes stables, les épaules détendues et contrôle chaque mouvement.",
+      "image": "tricep.gif",
+      "icon": "💪"
+    },
+    {
+      "name": "La chaise",
+      "duration": 30,
+      "description": "Adosse ton dos contre un mur et descends comme si tu étais assis. Garde les cuisses proches de l'horizontale, les genoux alignés avec les pieds et le dos contre le mur.",
+      "image": "Chair.gif",
+      "icon": "🤸"
+    },
+    {
+      "name": "Relevé de jambes allongé",
+      "duration": 60,
+      "description": "Allonge-toi sur le dos et soulève lentement les jambes, puis redescends sans toucher le sol. Contracte les abdominaux et garde le bas du dos stable contre le sol.",
+      "image": "LyingLegRaises.gif",
+      "icon": "🤸"
+    },
+    {
+      "name": "Russian Twist",
+      "duration": 30,
+      "description": "Assieds-toi, genoux pliés et buste légèrement incliné vers l'arrière. Tourne doucement le torse de chaque côté en gardant le dos droit et les abdominaux engagés.",
+      "image": "russiantwist.gif",
+      "icon": "🔥"
+    },
+    {
+      "name": "Pectoraux",
+      "duration": 30,
+      "description": "Place l'élastique derrière le dos, sous les aisselles. Pousse les bras vers l'avant à hauteur de poitrine, puis reviens lentement. Garde le dos droit, les abdominaux contractés et les épaules basses.",
+      "image": "pecs.gif",
+      "icon": "⭐"
+    },
+    {
+      "name": "Crunch",
+      "duration": 30,
+      "description": "Allonge-toi sur le dos, genoux pliés, puis soulève légèrement les épaules en contractant les abdominaux. Garde le bas du dos au sol et évite de tirer sur la nuque.",
+      "image": "crunch.gif",
+      "icon": "🏋️"
+    },
+    {
+      "name": "Étirements",
+      "duration": 120,
+      "description": "Étire doucement les principaux groupes musculaires. Maintiens chaque position sans rebondir, respire lentement et évite de forcer jusqu'à la douleur.",
+      "image": "Etirements.gif",
+      "icon": "🌿"
+    },
+    {
+      "name": "Terminé!",
+      "duration": 1,
+      "description": "Bravo, entraînement terminé ! Prends quelques instants pour récupérer, marcher doucement et reprendre une respiration calme.",
+      "image": "Applause.gif",
+      "icon": "🏆"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Circuit",
+      "start": 1,
+      "end": 9,
+      "repeats": 3
+    }
+  ],
+  "restSeconds": 20,
+  "normalVolume": 100,
+  "lowVolume": 20
+}
