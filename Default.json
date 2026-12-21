@@ -5,21 +5,21 @@
       "name": "Échauffement",
       "duration": 180,
       "description": "Marche sur place, monte les genoux et effectue des rotations des bras. Garde le dos droit, les épaules détendues et augmente progressivement le rythme.",
-      "image": "echauffement.gif",
+      "image": "Echauffement.gif",
       "icon": "🔥"
     },
     {
       "name": "Squats",
       "duration": 45,
       "description": "Descends les hanches vers l'arrière comme pour t'asseoir, puis remonte. Garde le dos droit, les talons au sol et les genoux alignés avec les pieds.",
-      "image": "squat.gif",
+      "image": "Squat.gif",
       "icon": "🏋️"
     },
     {
       "name": "Planche",
       "duration": 30,
       "description": "Maintiens ton corps droit en appui sur les avant-bras et les orteils. Contracte les abdominaux et les fessiers. Évite de creuser le dos ou de lever les hanches.",
-      "image": "planche.gif",
+      "image": "Planche.gif",
       "icon": "🧘"
     },
     {
@@ -33,7 +33,7 @@
       "name": "Tricep",
       "duration": 30,
       "description": "Effectue des extensions des avant-bras pour travailler l'arrière des bras. Garde les coudes stables, les épaules détendues et contrôle chaque mouvement.",
-      "image": "tricep.gif",
+      "image": "Tricep.gif",
       "icon": "💪"
     },
     {
@@ -54,21 +54,21 @@
       "name": "Russian Twist",
       "duration": 30,
       "description": "Assieds-toi, genoux pliés et buste légèrement incliné vers l'arrière. Tourne doucement le torse de chaque côté en gardant le dos droit et les abdominaux engagés.",
-      "image": "russiantwist.gif",
+      "image": "RussianTwist.gif",
       "icon": "🔥"
     },
     {
       "name": "Pectoraux",
       "duration": 30,
       "description": "Place l'élastique derrière le dos, sous les aisselles. Pousse les bras vers l'avant à hauteur de poitrine, puis reviens lentement. Garde le dos droit, les abdominaux contractés et les épaules basses.",
-      "image": "pecs.gif",
+      "image": "Pecs.gif",
       "icon": "⭐"
     },
     {
       "name": "Crunch",
       "duration": 30,
       "description": "Allonge-toi sur le dos, genoux pliés, puis soulève légèrement les épaules en contractant les abdominaux. Garde le bas du dos au sol et évite de tirer sur la nuque.",
-      "image": "crunch.gif",
+      "image": "Crunch.gif",
       "icon": "🏋️"
     },
     {
